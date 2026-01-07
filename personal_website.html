@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minul Hasan Arafat | Personal Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #0f172a;
+      --secondary: #1e293b;
+      --accent: #2563eb;
+      --bg: #f8fafc;
+      --text: #0f172a;
+      --muted: #475569;
+      --card: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: #ffffff;
+      padding: 80px 20px 60px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #cbd5f5;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    /* Navigation */
+    nav {
+      position: sticky;
+      top: 0;
+      background-color: #020617;
+      padding: 14px 10px;
+      text-align: center;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: #e5e7eb;
+      margin: 0 14px;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    /* Layout */
+    section {
+      max-width: 1000px;
+      margin: 70px auto;
+      padding: 0 24px;
+    }
+
+    section h2 {
+      font-size: 1.9rem;
+      margin-bottom: 30px;
+      color: var(--primary);
+      position: relative;
+    }
+
+    section h2::after {
+      content: "";
+      display: block;
+      width: 60px;
+      height: 3px;
+      background-color: var(--accent);
+      margin-top: 8px;
+    }
+
+    .card {
+      background-color: var(--card);
+      padding: 28px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+      margin-bottom: 25px;
+    }
+
+    /* Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    /* Lists */
+    ul {
+      padding-left: 18px;
+    }
+
+    ul li {
+      margin-bottom: 10px;
+      color: var(--muted);
+    }
+
+    /* Footer */
+    footer {
+      background-color: #020617;
+      color: #cbd5f5;
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header>
+    <h1>Minul Hasan Arafat</h1>
+    <p>International Relations Student at Tokyo International University, with interests in global politics, development studies, and digital skills.</p>
+  </header>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#goals">Goals</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+      <p>
+        I am Minul Hasan Arafat, an undergraduate student of International Relations at Tokyo International University, Japan. I come from Bangladesh and have a strong interest in understanding global politics, development challenges, and international cooperation.
+      </p>
+      <p>
+        Besides my academic life, I actively work on improving my Japanese language ability and practical skills such as digital tools, research, and communication. I believe steady improvement and discipline are the keys to long-term success.
+      </p>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <h2>Education</h2>
+    <div class="card">
+      <p><strong>Tokyo International University</strong>, Japan</p>
+      <p>Major: International Relations</p>
+      <p>Status: Undergraduate Student</p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Academic</h3>
+        <ul>
+          <li>International Relations</li>
+          <li>Development Studies</li>
+          <li>Academic Writing</li>
+          <li>Research & Analysis</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Language</h3>
+        <ul>
+          <li>English (Fluent)</li>
+          <li>Bengali (Native)</li>
+          <li>Japanese (N5–N4 Level)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Technical</h3>
+        <ul>
+          <li>Microsoft Excel</li>
+          <li>Basic Data Handling</li>
+          <li>Video Editing</li>
+          <li>Digital Tools</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2>Projects & Interests</h2>
+    <div class="card">
+      <p>
+        I have completed and worked on projects related to globalization, political economy, development, and human rights as part of my university coursework.
+      </p>
+      <p>
+        My personal interests include agriculture-based business ideas, automation, and building practical skills that connect academic knowledge with real-world applications.
+      </p>
+    </div>
+  </section>
+
+  <!-- GOALS -->
+  <section id="goals">
+    <h2>Future Goals</h2>
+    <div class="card">
+      <p>
+        My long-term goal is to work in fields related to international development, policy analysis, or global cooperation. I also aim to build professional skills that will allow me to contribute meaningfully to projects in Bangladesh and internationally.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+      <p>Email: your-email@example.com</p>
+      <p>Current Location: Japan</p>
+      <p>LinkedIn: <a href="#">Add your LinkedIn profile</a></p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Minul Hasan Arafat. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
